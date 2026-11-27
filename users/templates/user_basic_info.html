@@ -1,0 +1,174 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ITAM | Users</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f9;
+            padding: 30px;
+            color: #333;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        h1 {
+            margin-bottom: 8px;
+        }
+
+        .subtitle {
+            color: #777;
+            margin-bottom: 25px;
+        }
+
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+            gap: 15px;
+        }
+
+        .add-button {
+            background-color: #2563eb;
+            color: white;
+            padding: 11px 18px;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+
+        .table-container {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            overflow-x: auto;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            padding: 14px;
+            text-align: left;
+            border-bottom: 1px solid #eee;
+        }
+
+        th {
+            background-color: #f8fafc;
+            color: #555;
+        }
+
+        .active {
+            color: #15803d;
+            background: #dcfce7;
+            padding: 5px 10px;
+            border-radius: 12px;
+        }
+
+        .inactive {
+            color: #b91c1c;
+            background: #fee2e2;
+            padding: 5px 10px;
+            border-radius: 12px;
+        }
+
+        .action {
+            color: #2563eb;
+            text-decoration: none;
+            margin-right: 8px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="header">
+            <div>
+                <h1>Users Management</h1>
+                <p class="subtitle">Manage ITAM system users and their information.</p>
+            </div>
+
+            <a href="#" class="add-button">+ Add User</a>
+        </div>
+
+        <div class="table-container">
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Full Name</th>
+                        <th>Email</th>
+                        <th>Department</th>
+                        <th>Role</th>
+                        <th>Status</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>001</td>
+                        <td>Rakibul Islam</td>
+                        <td>rakib@example.com</td>
+                        <td>IT</td>
+                        <td>Admin</td>
+                        <td><span class="active">Active</span></td>
+                        <td>
+                            <a href="#" class="action">View</a>
+                            <a href="#" class="action">Edit</a>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>002</td>
+                        <td>John Smith</td>
+                        <td>john@example.com</td>
+                        <td>Finance</td>
+                        <td>Employee</td>
+                        <td><span class="active">Active</span></td>
+                        <td>
+                            <a href="#" class="action">View</a>
+                            <a href="#" class="action">Edit</a>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>003</td>
+                        <td>David Wilson</td>
+                        <td>david@example.com</td>
+                        <td>HR</td>
+                        <td>Manager</td>
+                        <td><span class="inactive">Inactive</span></td>
+                        <td>
+                            <a href="#" class="action">View</a>
+                            <a href="#" class="action">Edit</a>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
